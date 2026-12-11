@@ -1,5 +1,5 @@
 import type { Score } from "@prisma/client";
-import { cacheTag, revalidateTag } from "next/cache";
+import { cacheTag, updateTag } from "next/cache";
 import { prisma } from "./prisma";
 
 const PAGE_SIZE = 50;
@@ -33,9 +33,12 @@ export async function getPlayerScores(player: string, page = 1) {
   });
 }
 
-export function createScore(score: Omit<Score, "id" | "createdAt">) {
-  revalidateTag("scores", "max");
-  return prisma.score.create({
+// Only callable from a Server Action (updateTag requirement)
+export async function createScore(score: Omit<Score, "id" | "createdAt">) {
+  const created = await prisma.score.create({
     data: score,
   });
+  // Expire "scores" immediately so the player sees their score right away
+  updateTag("scores");
+  return created;
 }
