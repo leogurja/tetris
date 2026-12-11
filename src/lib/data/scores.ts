@@ -4,8 +4,11 @@ import { prisma } from "./prisma";
 
 const PAGE_SIZE = 50;
 
-export function getScores(page = 1) {
-  return prisma.score.findMany({
+export async function getScores(page = 1) {
+  "use cache";
+  cacheTag("scores");
+
+  return await prisma.score.findMany({
     orderBy: {
       score: "desc",
     },
@@ -14,9 +17,11 @@ export function getScores(page = 1) {
   });
 }
 
-export function getPlayerScores(player: string, page = 1) {
+export async function getPlayerScores(player: string, page = 1) {
+  "use cache";
   cacheTag("scores");
-  return prisma.score.findMany({
+
+  return await prisma.score.findMany({
     where: {
       player,
     },
