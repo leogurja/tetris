@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">) {
   return {
     title: t("title"),
     description: t("description"),
+    icons: { icon: { url: "/icon.svg", type: "image/svg+xml" } },
   };
 }
 

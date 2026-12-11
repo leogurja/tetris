@@ -21,7 +21,7 @@
   },
   "overrides": [
     {
-      "includes": ["src/assets/**/*.svg"],
+      "includes": ["src/assets/**/*.svg", "public/icon.svg"],
       "assist": { "enabled": false },
       "formatter": { "enabled": false },
       "linter": { "enabled": false }
