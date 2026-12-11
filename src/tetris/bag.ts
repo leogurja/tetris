@@ -1,5 +1,6 @@
 import { PIECES } from "@/lib/constants/pieces";
-import { Piece, type PieceOptions } from "./piece";
+import type { PieceOptions } from "./piece";
+import { Piece } from "./piece";
 
 let bag: PieceOptions[] = [];
 

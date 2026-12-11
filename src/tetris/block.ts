@@ -1,22 +1,22 @@
 import { twMerge } from "tailwind-merge";
 import { BOARD_HEIGHT, BOARD_WIDTH } from "@/lib/constants/board";
+import type { PieceType } from "@/lib/constants/pieces";
 import {
   BLOCK_COLOR_MAP,
-  type PieceType,
   UPCOMING_TRANSFORM_MAP,
 } from "@/lib/constants/pieces";
 
 export interface BlockOptions {
+  type: PieceType;
   x: number;
   y: number;
-  type: PieceType;
 }
 
 export interface RenderOptions {
-  width: number;
   height: number;
   isProjection?: boolean;
   isUpcoming?: boolean;
+  width: number;
 }
 
 export class Block {

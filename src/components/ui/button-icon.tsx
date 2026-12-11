@@ -3,8 +3,8 @@ import type { Icon as IconType } from "@phosphor-icons/react";
 import type { MouseEvent } from "react";
 
 interface ButtonProps {
-  onClick: (event: MouseEvent) => void;
   icon: IconType;
+  onClick: (event: MouseEvent) => void;
 }
 
 export function Button({ onClick, icon: Icon }: ButtonProps) {

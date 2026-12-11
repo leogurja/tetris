@@ -15,8 +15,8 @@ export function Board() {
   return (
     <main
       className={twMerge(
-        "h-fit w-fit select-none overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-900 p-2 shadow-md shadow-neutral-950",
-        gameState !== "Playing" ? "blur-sm" : null
+        "h-fit w-fit overflow-hidden rounded-2xl border border-neutral-700 bg-neutral-900 p-2 shadow-md shadow-neutral-950 select-none",
+        gameState === "Playing" ? null : "blur-sm"
       )}
     >
       <div className="relative mt-auto aspect-1/2 w-xs" ref={ref}>

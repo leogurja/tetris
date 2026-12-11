@@ -93,7 +93,7 @@ function Row({ children }: PropsWithChildren) {
 
 function Key({ children }: PropsWithChildren) {
   return (
-    <kbd className="rounded-lg border-neutral-500 bg-neutral-600 px-2 py-1.5 font-medium text-md text-neutral-100">
+    <kbd className="text-md rounded-lg border-neutral-500 bg-neutral-600 px-2 py-1.5 font-medium text-neutral-100">
       {children}
     </kbd>
   );

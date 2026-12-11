@@ -9,14 +9,14 @@ export function Slider(
 ) {
   return (
     <Primitive.Root
-      className="relative flex h-5 w-full touch-none select-none items-center"
+      className="relative flex h-5 w-full touch-none items-center select-none"
       ref={props.ref}
       {...props}
     >
       <Primitive.Track className="relative h-2 w-full grow rounded-full bg-neutral-700">
         <Primitive.Range className="absolute h-full rounded-full bg-neutral-100" />
       </Primitive.Track>
-      <Primitive.Thumb className="block size-5 rounded-full shadow-sm ring-offset-neutral-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50" />
+      <Primitive.Thumb className="block size-5 rounded-full shadow-sm ring-offset-neutral-800 transition-colors focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50" />
     </Primitive.Root>
   );
 }

@@ -20,11 +20,11 @@ export function Statistics() {
 
   return (
     <header className="grid w-full grid-cols-3 place-items-stretch items-center justify-between rounded-2xl pb-2">
-      <h2 className="font-bold text-sm">
+      <h2 className="text-sm font-bold">
         {t("level")} {level + 1}
       </h2>
-      <h2 className="text-center font-bold text-lg">{score}</h2>
-      <h2 className="text-end font-bold text-sm">
+      <h2 className="text-center text-lg font-bold">{score}</h2>
+      <h2 className="text-end text-sm font-bold">
         {t("highScore")} {highScore}
       </h2>
     </header>

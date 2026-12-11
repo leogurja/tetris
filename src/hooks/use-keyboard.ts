@@ -1,9 +1,9 @@
 import { useEffect } from "react";
 
 interface useKeyboardOptions<Key extends string, RepeatableKey extends Key> {
+  allowRepeat: RepeatableKey[];
   onKeyDown: Record<Key, () => void>;
   onKeyUp: Partial<Record<Key, () => void>>;
-  allowRepeat: RepeatableKey[];
 }
 
 export function useKeyboard<Key extends string, RepeatableKey extends Key>({

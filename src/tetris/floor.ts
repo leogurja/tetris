@@ -2,8 +2,8 @@ import { SCORE_TABLE } from "@/lib/constants/score";
 import type { Block } from "./block";
 
 export interface RenderOptions {
-  width: number;
   height: number;
+  width: number;
 }
 
 export class Floor {

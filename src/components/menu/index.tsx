@@ -1,6 +1,6 @@
+import type { Icon } from "@phosphor-icons/react";
 import {
   ArrowClockwiseIcon,
-  type Icon,
   PauseIcon,
   PlayIcon,
   SpeakerHighIcon,

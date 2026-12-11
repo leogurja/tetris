@@ -14,7 +14,7 @@ export async function Nav({ locale }: NavProps) {
 
   return (
     <nav className="flex items-center border-b border-b-neutral-700 p-3 px-6">
-      <h1 className="font-bold text-lg">Tetris</h1>
+      <h1 className="text-lg font-bold">Tetris</h1>
 
       <div className="ml-auto flex items-center gap-5">
         <ExternalLink href="https://gurgel.io">{t("portfolio")}</ExternalLink>

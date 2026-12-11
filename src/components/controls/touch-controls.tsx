@@ -52,8 +52,8 @@ export function TouchControls() {
 
 interface KeyProps {
   onClick?: () => void;
-  onTouchStart?: () => void;
   onTouchEnd?: () => void;
+  onTouchStart?: () => void;
 }
 
 function Key({

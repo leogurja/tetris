@@ -1,5 +1,6 @@
 import type { PieceType } from "@/lib/constants/pieces";
-import { Block, type BlockOptions } from "./block";
+import type { BlockOptions } from "./block";
+import { Block } from "./block";
 import type { Floor } from "./floor";
 
 export interface PieceOptions {
@@ -8,14 +9,15 @@ export interface PieceOptions {
 }
 
 interface RenderOptions {
-  width: number;
   height: number;
   isUpcoming?: boolean;
+  width: number;
 }
 
 export class Piece {
   blocks: Block[];
   type: PieceType;
+  // biome-ignore lint/style/useReadonlyClassProperties: reassigned on the projected instance in project()
   private isProjection = false;
 
   constructor({ blocks, type }: PieceOptions) {

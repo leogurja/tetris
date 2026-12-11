@@ -1,4 +1,7 @@
-onlyBuiltDependencies:
-  - '@prisma/engines'
-  - '@swc/core'
-  - prisma
+allowBuilds:
+  "@parcel/watcher": true
+  "@prisma/engines": true
+  "@swc/core": true
+  esbuild: true
+  prisma: true
+  sharp: true

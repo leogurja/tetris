@@ -7,25 +7,25 @@ import { Floor } from "./floor";
 import { Piece } from "./piece";
 
 export interface TetrisStore {
-  piece: Piece;
-  nextPiece: Piece;
   floor: Floor;
-  isAccelerated: boolean;
-  score: number;
   gameState: GameState;
+  hardDrop: () => void;
+  isAccelerated: boolean;
   isMuted: boolean;
   level: () => number;
-  tickRate: () => number;
-
-  update: () => void;
-  toggleIsMuted: () => void;
-  toggleGameState: () => void;
-  rotate: () => void;
   moveLeft: () => void;
   moveRight: () => void;
+  nextPiece: Piece;
+  piece: Piece;
+  rotate: () => void;
+  score: number;
   startSoftDrop: () => void;
   stopSoftDrop: () => void;
-  hardDrop: () => void;
+  tickRate: () => number;
+  toggleGameState: () => void;
+  toggleIsMuted: () => void;
+
+  update: () => void;
 }
 
 const useTetrisStore = create<TetrisStore>()((set, get) => ({
