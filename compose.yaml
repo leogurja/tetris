@@ -1,0 +1,22 @@
+services:
+  db:
+    image: docker.io/library/postgres:18-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tetris
+      POSTGRES_PASSWORD: tetris
+      POSTGRES_DB: tetris
+    ports:
+      - "5432:5432"
+    volumes:
+      # Postgres 18+ stores data in /var/lib/postgresql/<major>/docker,
+      # so the volume must be mounted at /var/lib/postgresql (not .../data).
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U tetris -d tetris" ]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:
